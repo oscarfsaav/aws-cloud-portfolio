@@ -21,6 +21,7 @@ Mi formación en cloud es autodidacta, a través del curso y los laboratorios de
 | 02 | [Cloud Resume Challenge](./02-cloud-resume-challenge) | Route 53, ACM, CloudFront, S3, API Gateway, Lambda, DynamoDB, IAM | Consola | ✅ En producción en [oscarfragueiro.com](https://oscarfragueiro.com) |
 | 03 | [Arquitectura web de alta disponibilidad](./03-high-availability-architecture) | VPC, ALB, EC2, NAT Gateway, Security Groups, EC2 Instance Connect Endpoint | Consola | 📄 Documentado (entorno eliminado para evitar costes) |
 | 04 | [Alta disponibilidad con Terraform](./04-terraform-ha-architecture) | VPC, ALB, Auto Scaling Group, ACM, Route 53, Systems Manager, IAM | Terraform | 📄 Documentado, con prueba de fallo (entorno eliminado con `terraform destroy`) |
+| 05 | [Gestor de incidencias en AWS (Spring Boot + PostgreSQL)](./05-incident-manager) | ECR, ECS Fargate, ALB, RDS Multi-AZ, Secrets Manager, CloudWatch, SNS, IAM (OIDC) | Terraform + GitHub Actions | 📄 Documentado, con pruebas de fallo (entorno eliminado con `terraform destroy`) |
 
 ## 🧭 Cómo trabajo
 
@@ -30,5 +31,5 @@ Mi formación en cloud es autodidacta, a través del curso y los laboratorios de
 
 ## 🔮 Próximos pasos
 
-- Una aplicación backend completa en AWS (**Java/Spring Boot + PostgreSQL**) con contenedores, base de datos gestionada, secretos y alarmas, todo con Terraform.
-- **CI/CD** con GitHub Actions.
+- **HTTPS con dominio propio** y estado de Terraform en un **backend remoto** (S3 con bloqueo) para los siguientes despliegues.
+- Mejorar el pipeline del proyecto 05 con **tests y escaneo de la imagen**, y **migraciones de base de datos** versionadas.
