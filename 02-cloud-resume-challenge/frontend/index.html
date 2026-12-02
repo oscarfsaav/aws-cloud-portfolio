@@ -306,6 +306,13 @@
                 <h2>Proyectos</h2>
                 <div>
                     <article class="item">
+                        <h3 class="title">Gestor de incidencias en AWS: Spring Boot, ECS y RDS</h3>
+                        <p>Una API en Java con base de datos PostgreSQL, desplegada en contenedores en dos zonas de disponibilidad con Terraform (42 recursos). La contraseña de la base de datos vive en Secrets Manager y nunca pasa por el código. Un pipeline de GitHub Actions construye la imagen y la despliega sin guardar ninguna clave de AWS. Probé dos fallos a propósito: la caída forzada de la base de datos (unos 40 segundos de corte y recuperación automática) y la eliminación de una tarea del servicio (sin errores en las peticiones que lancé).</p>
+                        <p class="stack">Terraform, ECS Fargate, ECR, RDS Multi-AZ, ALB, Secrets Manager, CloudWatch, SNS, GitHub Actions (OIDC).</p>
+                        <a class="go" href="https://github.com/oscarfsaav/aws-cloud-portfolio/tree/main/05-incident-manager" target="_blank" rel="noopener">Diagrama, código y evidencias en GitHub</a>
+                    </article>
+
+                    <article class="item">
                         <h3 class="title">Alta disponibilidad en AWS con Terraform</h3>
                         <p>Una capa web repartida en dos zonas de disponibilidad, con balanceador y HTTPS, que escala según la carga de CPU. Las máquinas no tienen SSH abierto: se accede con Systems Manager. Está definida con Terraform (36 recursos) y la probé eliminando una instancia a propósito: el sistema lanzó la sustituta en cuestión de segundos.</p>
                         <p class="stack">Terraform, VPC, ALB, Auto Scaling, ACM, Route 53, Systems Manager.</p>
@@ -380,8 +387,8 @@
                 <h2>Experiencia</h2>
                 <div>
                     <article class="item">
-                        <h3 class="title">Desarrollador de software en prácticas, Aerín Sistemas</h3>
-                        <p class="when">Abril – junio de 2026</p>
+                        <h3 class="title">Desarrollador de software, Aerín Sistemas</h3>
+                        <p class="when">Abril – junio de 2026 · Prácticas formativas</p>
                         <ul>
                             <li>Desarrollé un endpoint REST que devuelve series históricas horarias de datos meteorológicos para cualquier coordenada y rango de fechas.</li>
                             <li>Desarrollé en Python un importador masivo de clientes: lee CSV, crea y actualiza usuarios con sus permisos, genera las contraseñas en un archivo de salida seguro e informa de los errores por fila.</li>
