@@ -86,4 +86,8 @@ resource "aws_ecs_service" "app" {
     aws_route_table_association.private,
     aws_nat_gateway.main,
   ]
+
+  lifecycle {
+    ignore_changes = [task_definition]
+  }
 }
