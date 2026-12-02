@@ -24,7 +24,7 @@ data "aws_iam_policy_document" "github_assume" {
     condition {
       test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:oscarfsaav/aws-cloud-portfolio:ref:refs/heads/main"]
+      values   = ["repo:oscarfsaav@188163332/aws-cloud-portfolio@1329844847:ref:refs/heads/main"]
     }
   }
 }
