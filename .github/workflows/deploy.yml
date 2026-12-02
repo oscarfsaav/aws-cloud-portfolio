@@ -1,13 +1,17 @@
 name: Deploy incident-manager
 
+# Disparo automatico desactivado: el entorno de AWS esta destruido.
+# Para reactivarlo al volver a desplegar, restaura el bloque "push" siguiente:
+#
+#   push:
+#     branches: [main]
+#     paths:
+#       - "05-incident-manager/**"
+#       - "!05-incident-manager/capturas/**"
+#       - "!05-incident-manager/terraform/**"
+#       - "!05-incident-manager/*.md"
+#       - ".github/workflows/deploy.yml"
 on:
-  push:
-    branches: [main]
-    paths:
-      - "05-incident-manager/**"
-      - "!05-incident-manager/capturas/**"
-      - "!05-incident-manager/terraform/**"
-      - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
 permissions:
